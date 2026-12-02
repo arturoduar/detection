@@ -1,1 +1,1 @@
-# detection - evaluator
+# detection - trainer
